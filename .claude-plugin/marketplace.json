@@ -1,0 +1,14 @@
+{
+  "name": "onavan",
+  "owner": {
+    "name": "Onavan"
+  },
+  "description": "Skills van Onavan.",
+  "plugins": [
+    {
+      "name": "onavan-site",
+      "source": "./",
+      "description": "Bouw en beheer je Onavan-website en webshop met Claude of Codex."
+    }
+  ]
+}
